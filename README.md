@@ -180,9 +180,9 @@ ConectaSCS/
 
 | Integrantes
 
-Cauã Landim
-kauã Duarte
-Matheus Braga
+Cauã Landim/
+kauã Duarte/
+Matheus Braga/
 Renato Oliveira 
 **Licença:** MIT (conforme recomendação do template da disciplina). Consulte o arquivo `LICENSE`.
 

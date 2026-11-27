@@ -1,0 +1,109 @@
+# Manual Técnico Parcial — Conecta SCS
+
+**Versão:** 1.0 · **Data:** 27/11/2026 · **Repositório:** inserir URL do repositório GitHub
+
+## 1. Público-alvo e tarefas
+
+Este manual se destina a uma pessoa desenvolvedora que assumirá a manutenção do Conecta SCS ou dará continuidade ao projeto em uma próxima etapa acadêmica.
+
+Ao final da leitura, essa pessoa deve conseguir:
+
+- identificar os componentes da interface, da API e os limites de integração existentes (resolvido na seção 2);
+- localizar e compreender a rota HTTP implementada no back-end, incluindo sua resposta atual (resolvido na seção 3).
+
+## 2. Arquitetura básica
+
+### Visão geral
+
+O Conecta SCS possui uma interface web construída com HTML, CSS e JavaScript, localizada em `frontend/`, e um servidor HTTP independente em Node.js com Express, localizado em `backend/`. O servidor disponibiliza a rota `GET /api/saude` na porta `3003`. Nesta versão, o front-end não realiza chamadas à API e o back-end não possui integração funcional com banco de dados. A interface contém funcionalidades demonstrativas executadas no navegador.
+
+### Componentes e responsabilidades
+
+| Componente | Responsabilidade | Tecnologia e versão identificada | Pasta no repositório |
+|---|---|---|---|
+| Interface principal | Exibir as seções de notícias, consultas, horários, Meu SUS e TFD | HTML5, CSS3 e JavaScript | `frontend/` |
+| Tela de cadastro | Exibir formulário e aplicar máscaras/campo internacional de telefone | HTML5, CSS3, JavaScript e intl-tel-input 25.3.0 | `frontend/cadastro.html`, `frontend/scripts/` |
+| Scripts da interface | Controlar navegação, formulários e geração de comprovante demonstrativo | JavaScript do navegador | `frontend/scripts/` |
+| API HTTP | Disponibilizar endpoint de status do servidor | Node.js (versão não fixada), Express 5.2.1 | `backend/server.js` |
+| Recursos visuais | Fornecer imagens, logotipo e materiais visuais | PNG, JPG e WebP | `img/` |
+| Bibliotecas externas | Calendário, geração de PDF e telefone internacional | FullCalendar 6.1.15, html2pdf.js 0.10.3 e intl-tel-input 25.3.0 | Carregadas por CDN no HTML |
+
+### Diagrama de componentes
+
+```mermaid
+flowchart TB
+    U[Pessoa usuária] --> B[Navegador]
+    B --> FE[Front-end<br/>HTML + CSS + JavaScript<br/>frontend/]
+    API[API independente<br/>Node.js + Express 5.2.1<br/>GET /api/saude<br/>porta 3003<br/>backend/]
+    DB[(Banco de dados<br/>não conectado)]
+    FE -. sem integração HTTP nesta versão .-> API
+    API -. sem persistência .-> DB
+```
+
+### Decisões técnicas
+
+1. **Separação entre interface e servidor:** o front-end e o back-end ficam em pastas próprias, facilitando a manutenção independente de cada parte.
+2. **Express para a API:** o Express foi utilizado para disponibilizar uma rota HTTP simples de verificação do servidor.
+3. **Bibliotecas externas por CDN:** FullCalendar, html2pdf.js e intl-tel-input são carregadas diretamente nos documentos HTML, evitando uma etapa de compilação do front-end. Isso exige conexão com a internet para carregar esses recursos.
+
+## 3. Referência da API
+
+### Visão geral
+
+Esta seção documenta a rota implementada em `backend/server.js`.
+
+- **Endereço base local:** `http://localhost:3003`
+- **Autenticação:** não implementada nesta versão.
+- **Formato de resposta:** JSON.
+- **Persistência:** a rota não consulta nem grava dados em banco.
+- **Escopo:** endpoint de status do servidor; não realiza agendamento de consultas.
+
+### GET `/api/saude`
+
+Verifica se o servidor Express está ativo e retorna uma mensagem de status.
+
+**Parâmetros:** não há parâmetros de rota, query string ou corpo obrigatórios.
+
+**Exemplo de requisição:**
+
+```http
+GET /api/saude HTTP/1.1
+Host: localhost:3003
+Accept: application/json
+```
+
+Ou pelo terminal:
+
+```bash
+curl http://localhost:3003/api/saude
+```
+
+**Resposta de sucesso:** `200 OK`, com o JSON:
+
+```json
+{
+  "status": "OK",
+  "mensagem": "Servidor de Saude SCS Online"
+}
+```
+
+**Erros possíveis:**
+
+| Código ou mensagem | Causa provável | Como resolver |
+|---|---|---|
+| `ECONNREFUSED` | Servidor não iniciado ou porta incorreta | Entrar em `backend/`, executar `npm start` e conferir a porta 3003 |
+| `Cannot GET /api/saude` | Caminho ou método HTTP incorreto, ou servidor diferente em execução | Usar `GET /api/saude` e conferir o arquivo `backend/server.js` |
+| `EADDRINUSE` | Outro processo já está usando a porta 3003 | Encerrar o processo que ocupa a porta ou alterar a porta no servidor e atualizar esta documentação |
+
+## 4. Próximas seções previstas
+
+| Seção prevista | Quando será incluída |
+|---|---|
+| Estrutura do banco de dados | Quando o modelo de dados e a integração com o banco forem implementados e validados |
+| Regras de negócio | Na próxima etapa, após formalização dos requisitos e implementação das validações |
+| Implantação no servidor | Na etapa de publicação/hospedagem |
+| Solução de problemas e guia de manutenção | Na próxima entrega, após registrar procedimentos reais de manutenção e erros encontrados |
+
+---
+
+**Observação de escopo:** este manual descreve somente o código presente nesta versão do repositório. Funcionalidades visuais, telas demonstrativas ou ideias de integração futura não são apresentadas como recursos já implementados.

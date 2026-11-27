@@ -1,0 +1,299 @@
+.dentroDoMeusSus{
+   display: flex;
+    align-items: flex-start;
+    gap: 30px;
+
+}
+
+
+.ActionsMySus{
+    display: flex;
+    flex-direction: column;
+    gap: 31px;
+
+    background-color: #011d44;
+
+    width: 220px;
+    min-height: 520px;
+
+    align-items: center;
+
+    padding: 20px;
+
+    border-radius: 0 20px 20px 0;
+    box-shadow: 0px 10px 12px #111111;
+    
+}
+
+.ActionsMySus button{
+    background-color: #ffffff;
+    display: flex;
+    color: #01051a;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    text-align: center;
+    align-items: center ;
+    justify-content: center;
+    transition: 0.3s;
+    width: 150px;
+    height: 40px;
+    
+}
+
+.ActionsMySus button:hover {
+  transform: scale(1.04);
+  box-shadow: 0px 10px 12px #111111;
+  color: #161616;
+}
+
+
+.ActionsMySus-btn-ativo,
+.ActionsMySus-btn-ativo:hover {
+  background-color: #01051a !important;
+  color: #ececec !important;
+  border: 2px solid #111111 !important;
+}
+
+.icon-svg{
+    width: 24px;
+    height: 24px;
+
+  
+
+    stroke: currentColor;
+
+    transition: 0.3s;
+}
+
+
+
+.conteudoSUS{
+    flex: 1;
+    display: none;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    min-height: 520px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.PesquisaExames{
+    gap: 10px;
+}
+
+.FiltroExameSus{
+    background-color: transparent;
+    width: 150px;
+    border: 1px #000000 solid;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.FiltroExameSus:hover{
+    transform: scale(1.01);
+
+    box-shadow: 0px 3px 1px #0000001f;
+}
+
+
+.ExamsPreview{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    border: 1px solid #dadada;
+    margin-top: 20px;
+    overflow-y: auto;
+    flex-direction: column;
+}
+
+.TypeExamConsult{
+    display: flex;
+    height: 80px;
+    width: 95%;
+    margin-top: 20px;
+    border-bottom: 1px solid #9e9e9e;
+    margin-left: 15px;
+    
+}
+
+.informationsExams{
+    display: flex;
+    margin-left: 20px;
+    margin-bottom: 15px;
+    width: 450px;
+    
+    flex-direction: column;
+}
+
+.InteractionsExams{
+    display: flex;
+    margin-left: 25px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/*------------ buttons personalizados Exames ---------*/
+
+.RaioXButton{
+  height: 50px;
+  width: 50px;
+  
+  border-radius: 10px;
+  background-color: #ffffff52;
+  border: 1px solid #011d44;
+  color: #022e5c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.SangueButton{
+    height: 50px;
+    width: 50px;
+  
+  border-radius: 10px;
+  background-color: #ffffff52;
+  border: 1px solid #440101;
+  color: #5c0202;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.VistaButton{
+    height: 50px;
+    width: 50px;
+  
+  border-radius: 10px;
+  background-color: #ffffff52;
+  border: 1px solid #013c44;
+  color: #02525c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ultrassomButton{
+    height: 50px;
+    width: 50px;
+  
+  border-radius: 10px;
+  background-color: #ffffff52;
+  border: 1px solid #22025c;
+  color: #22025c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.excelButton{
+  height: 30px;
+  width: 90px;
+  
+  border-radius: 10px;
+  background-color: #ffffff52;
+  border: 1px solid #007910;
+  color: #007910;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.pdfButton{
+  height: 30px;
+  width: 90px;
+  
+  border-radius: 10px;
+  background-color: #ffffff52;
+  border: 1px solid #440101;
+  color: #5c0202;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.visualizarButton{
+  height: 30px;
+  width: 90px;
+  
+  border-radius: 10px;
+  background-color: #ffffff52;
+  border: 1px solid #011d44;
+  color: #022e5c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+
+/* --------------------- SVGs de Buttons exames -----------------*/
+
+.excelSvg{
+    height: 20px;
+    width: 20px;
+       
+}
+
+.pdfSvg{
+    height: 20px;
+    width: 20px;
+       
+}
+
+.icone{
+    width: 32px;
+    height: 32px;
+    color: rgb(138, 186, 250); /* muda a cor do SVG */
+}
+
+
+
+
+
+
+
+
+
+
+
+.conteudoBotoesSus{
+    display: none;
+}
+
+
+
+.BtnSusActions{
+    background-color: transparent;
+    border: transparent;
+    cursor: pointer;
+    border-radius: 100px;
+    transition: 0.9s;
+}
+
+.BtnSusActions:hover{
+    transform: scale(1.03);
+}
+
+
+
+
+.Config{
+    display: flex;
+    
+}

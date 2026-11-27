@@ -1,0 +1,370 @@
+/*--------------- ESTRUTURA DO SITE -----------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f3f8fc;
+    color: #222;
+    
+}
+/*----------------------------------------------*/
+
+
+
+
+/* ------------------------ NAVEGAÇÃO HEADER ---------------------*/
+header {
+    background: #060d1d;
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-bottom: 2px solid #222;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 90%;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    gap: 10px;
+    font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+}
+
+.logo img {
+    height: 50px;
+    width: 70px;
+    background-color: transparent;
+    border: transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.logo img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 5px 7px #222;
+}
+
+.bottom-logo h1{
+    font-size: 24px;
+}
+
+.bottom-logo span{
+    font-size: 15px;
+    color: #c0c0c0;
+    font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+}
+
+
+nav button {
+    background: transparent;
+   
+    padding: 10px 20px;
+    margin: 0 5px;
+    border: none;
+    cursor: pointer;
+    color: #ffffff;
+    font-weight: bold;
+    transition: 0.3s;
+    height: 60px;
+    font-size: 15px;
+}
+
+
+.nav-btn-ativo {
+    
+    color: #2d87ee ;
+   
+    background-color: transparent;
+}
+
+main {
+    padding: 30px;
+}
+
+h2 {
+    color: #007bff;
+    margin-bottom: 20px;
+}
+/* -----------------------------------------------------*/
+
+
+/* ------------------ LINHA DE SEPARAÇÃO ---------------------*/
+
+.LinhaDeSeparacao{
+    margin-top:3% ;
+    margin-bottom:3% ;
+    width: 100%;
+    height: 1px;
+    background-color: #e6e6e6;
+    
+}
+
+.tittle-left-noticias{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 10px;
+}
+
+.LinhaDeSeparacao-left-noticias{
+    width: 30%;
+    height: 1px;
+    background-color: #2a5f9c;
+   
+}
+
+
+
+
+.left-Noticias{
+    display: flex;
+    gap: 10px;
+}
+
+.informations-left-noticias{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background-color: #ffffff;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px #00000025;
+}
+
+.header-informations-left-noticias{
+   background-color: #011025;
+   width: 100%;
+   color: #d3e1ff;
+   height: 70px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+
+}
+
+.informations-left-noticias p{
+  font-size: 17px;
+}
+
+.informations-left-noticias button{
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    border: 1px solid #000000;
+    cursor: pointer;
+    transition: 0.5s;
+    width: 200px;
+}
+
+.informations-left-noticias button:hover{
+    background: #011d44;
+    color: #ffffff;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+input, select, button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button[type="submit"] {
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    border: 1px solid #000000;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+button[type="submit"]:hover {
+    background: #011d44;
+    color: #ffffff;
+}
+
+
+.pagina {
+    display: none;
+
+}
+
+.pagina.ativa {
+    display: block;
+}
+
+
+
+#Logo SUS{
+    background-color: transparent;
+    border: transparent;
+    border-radius: 200px;
+}
+
+
+
+
+
+
+/* ----- AREA DO FOOTER E BACK PAGE ESTILIZADO COM ANIMAÇÃO -----*/
+
+.footerBackPage {
+    text-align: center;
+    padding: 10px 0;
+    background: #102335;
+    color: white;
+    margin-top: 40px;
+    height: 55px;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    position: fixed;
+    z-index: 1000;
+}
+
+.infromationsSCS{
+    opacity:0;
+    transform:translateY(50px);
+
+    position: relative;
+
+    width: 100%;
+    min-height: 180px;
+
+    transition:1.5s ease;
+    gap: 40px;
+}
+
+.infromationsSCS.show{
+    opacity:1;
+    transform:translateY(0);
+
+    width:100vw;
+    margin-left:calc(50% - 50vw);
+
+    background:#011025;
+
+    min-height:180px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.DescriptionsInformations{
+    display: flex;
+    margin-bottom: 07px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.DescriptionsInformations,h4{
+    color: #d8d8d8;
+}
+
+.infromationsSCSActions{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 56px;
+}
+
+.FooterFixedButton{
+    background-color: transparent;
+    color: #4e9efa;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.FooterFixedButtonLogin{
+    background-color: transparent;
+    color: #2a5f9c;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.SvgsLogin{
+    height:30px;
+}
+
+.FooterFixedButtonLogin:hover{
+    transform:translateY(-5px);
+}
+
+/* --------------------------------------------------------------------*/
+
+
+
+
+
+/*--------------------------- Reutilizáveis de css e estilização --------------------*/
+
+.buttonsStyleActions{
+    background-color: transparent;
+    border: 1px solid #001457;
+    transition: 0.6s;
+}
+
+.buttonsStyleActions:hover{
+    background-color: #d8e1ff;
+    border: 1.8px solid #001457;
+}
+
+
+/* ----------------------------------------------------------------------------------*/
+
+
+
+/* ============================================================================ */
+/* ================================ BASE RESPONSIVA =========================== */
+/* ============================================================================ */
+/*
+   As regras de CELULAR e TABLET ficam em css/mobile.css, que precisa ser o
+   ÚLTIMO <link> do <head>. (Antes elas ficavam aqui, mas este arquivo carrega
+   ANTES dos Section_*.css, então as regras de desktop sobrescreviam as de mobile.)
+*/
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ícones do menu: só aparecem na barra inferior do mobile */
+.nav-ico {
+    display: none;
+}

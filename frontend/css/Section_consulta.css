@@ -1,0 +1,395 @@
+/* ---------------- CONSULTA SUS -------------- */
+
+#consultas{
+
+    background:#f4f8fd;
+
+    
+}
+
+.hero-consulta{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    padding:40px;
+
+    background:#01193a;
+
+    border-radius:20px;
+}
+
+.tittleConsultSUS{
+    color: #ffffff;
+}
+
+.hero-texto p{
+
+    color:#5d6778;
+
+    max-width:500px;
+}
+
+.hero-img img{
+    width: 600px;
+    border-radius: 10px;
+
+    -webkit-mask-image: linear-gradient(
+        to right,
+        black 0%,
+        black 50%,
+        transparent 100%
+    );
+
+    mask-image: linear-gradient(
+        to right,
+        black 0%,
+        black 50%,
+        transparent 100%
+    );
+}
+
+.ObservationsConsults{
+    color: #969696;
+    margin-top: 20px;
+}
+
+.observations-exame-consult{
+    height: 150px;
+    width: 98.5%;
+    background-color: hsla(214, 95%, 15%, 0.11);
+    border: 1px solid #001457a6;
+    color: #001570;
+    box-shadow:0 10px 35px rgba(0,0,0,.10);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    align-items: center;
+    display: flex;
+}
+
+.observations-exame-consult, p{
+    margin-left: 10px;
+}
+
+
+.ConsultAndAgends{
+
+    display:grid;
+
+    grid-template-columns:4fr 1fr;
+
+    gap: 10px;
+     
+}
+
+#form-consulta{
+     width: 100%;
+    max-width: 1085px;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+#form-consulta h3{
+
+    color:#0057c2;
+
+    margin-bottom:25px;
+}
+
+#form-consulta input,
+#form-consulta select,
+#form-consulta textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #d8dce3;
+
+    border-radius:10px;
+
+    margin-bottom:15px;
+}
+
+.linha-dupla{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:15px;
+}
+
+
+
+.Btn-Consulta-Exame{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.AgendamentoConsulta_Btn{
+    
+    width: 20%;
+    padding:15px;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:600;
+    margin-top:10px;
+   
+}
+
+.LimpaDados_Btn{
+    height: 40px;
+    width: 10%;
+    border-radius:10px;
+    font-size:14px;
+    font-weight:500;
+    margin-top:10px;
+    background-color: #fff;
+    border: none;
+    cursor: pointer;
+
+}
+
+.LimpaDados_Btn:hover{
+  border: 1px solid #000000;
+  transform: scale(1.01);
+  box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.painel-lateral{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.painel-lateral h3{
+
+    color:#0057c2;
+}
+
+.info-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+    width: 280px;
+
+    color:#494949bb;
+}
+
+.unidade-card{
+
+    background:#eef5ff;
+
+    padding:20px;
+
+    border-radius:15px;
+}
+
+#resultado-consulta{
+
+    margin-top:20px;
+
+    padding:15px;
+
+    border-radius:10px;
+}
+
+
+
+/*----------------------------------------------------------------------------------------*/
+
+
+/* ---------------- CARD EXAME AGENDADO ------------ */
+
+.top-card-exame-agendado{
+    background-color: #060d1d;
+    height: 80px;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.top-card-exame-agendado img{
+    background-color: transparent;
+    height: 40px;
+    width: 50px;
+}
+.Info-header-consulta{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column ;
+    border-radius: 10px;
+    background-color: transparent;
+    border: none;
+    color: #ffffffa9;
+    box-shadow:0 10px 35px rgba(0,0,0,.10);
+    width: 300px;
+}
+
+.svg-chekin{
+    height: 20px;
+    width: 20px;
+}
+
+.card-exame-agendado{
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    background-color: #ffffff;
+    box-shadow:0 10px 35px rgba(0,0,0,.10);
+    border-radius: 10px;
+    height: 770px;
+    width: 60%;
+    align-items: center;
+
+}
+
+.detalhes-consulta{
+   display: flex;
+   flex-direction: column;
+   
+   align-items: center;
+   background-color: #ffffff;
+   margin-top: 10px;
+   width: 90%;
+   height: 530px;
+   gap: 12px;
+   border-radius: 10px;
+   box-shadow:0 10px 35px rgba(0,0,0,.10);
+}
+
+.Dados_Pessoais_Conasulta_Agendada{
+    display: flex;
+    width: 100%;
+}
+
+.Dados_Pessoais_Dentro{
+    width: 50%;
+}
+
+
+.btn-card-agendado{
+    display: flex;
+    gap: 20px;
+}
+
+.Cancela-Agenda-agendado{
+    background-color: transparent;
+    border: 1px solid#01193a;
+    font-weight: 30px;
+    cursor: pointer;
+    transition: 0.6s;
+}
+
+.Cancela-Agenda-agendado:hover{
+    border: 1px solid #da0000;
+    background: #2e0101fb;
+    border: none;
+    color: #ffffff;
+    font-weight: 30px;
+}
+
+.Comprovante-Agenda-agendado{
+    background-color: transparent;
+    border: 1px solid#01193a;
+    font-weight: 30px;
+    cursor: pointer;
+    transition: 0.6s;
+}
+
+.Comprovante-Agenda-agendado:hover{
+    background: #011d44;
+    color: #ffffff;
+    font-weight: 30px;
+}
+
+
+
+.Observacoes_Card_agendado{
+    width: 90%;
+    height: 170px;
+    margin-top: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+   
+    flex-direction: column;
+    background-color: hsla(0, 100%, 51%, 0.11);
+    border: 1px solid #570000a6;
+    color: #700000;
+    box-shadow:0 10px 35px rgba(0,0,0,.10);
+    gap: 10px;
+}
+
+.footer-card-agendado{
+    width: 90%;
+    height: 100px;
+    margin-top: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: hsla(214, 100%, 51%, 0.11);
+    border: 1px solid #001457a6;
+    color: #001570;
+    box-shadow:0 10px 35px rgba(0,0,0,.10);
+    gap: 10px;
+}
+
+.titulo-consulta-agendada{
+    color: #0057c2;
+}
+
+.dados-consulta-agendada{
+  display: flex;
+  width: 90%;
+  height: 60px;
+  
+  align-items: center;
+  border-bottom: 1px solid #e6e6e6;
+  margin-left: 10px;
+  
+}
+
+.dados-consulta-agendada-p{
+    align-items: center;
+    justify-content: center;
+    
+    margin-left: 10px;
+    margin: 8px;
+}
+/* -----------------------------------------------------*/
+
+
+
+

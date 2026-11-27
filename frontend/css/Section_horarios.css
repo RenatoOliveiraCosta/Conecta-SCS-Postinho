@@ -1,0 +1,141 @@
+/*---------- CALENDARIOS DE MEDICOS POR SEMANA --------*/
+
+.agenda-wrap{
+    width:90%;
+    height: 80%;
+    overflow-x:auto;
+    background:#fff;
+    border-radius:18px;
+    padding:12px;
+    border:1px solid #dfe8e8;
+    margin-left: 4%;
+}
+
+.agenda-grid{
+    display:grid;
+    grid-template-columns:80px repeat(5,1fr);
+    gap:6px;
+    width:100%;
+}
+
+.agenda-head{
+     background:#002950;
+    color:#ffffff;
+    font-weight:700;
+    text-transform:uppercase;
+    font-size:.75rem;
+    padding:14px;
+    text-align:center;
+    border-radius:6px;
+}
+
+.agenda-time{
+    background:#002950;
+    color:#ffffff;
+    font-family:monospace;
+    font-size:.75rem;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:6px;
+    min-height:42px;
+}
+
+.slot{
+    min-height:42px;
+    border-radius:8px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:10px;
+    transition:.2s;
+    border:1px solid #d9e2e2;
+}
+
+.informationsHorarios_ConectsSCS{
+    height: 180px;
+    width: 98.5%;
+    background-color: hsla(214, 95%, 15%, 0.11);
+    border: 1px solid #001457a6;
+    color: #001570;
+    box-shadow:0 10px 35px rgba(0,0,0,.10);
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.field-inline{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.typesStylesHour{
+    color: #002153;
+}
+
+.filtroEspecialidade:hover{
+     border: 1px solid #007bff;
+     border-radius: 0px;
+}
+
+
+.agenda-legend{
+   display: flex;
+   align-items: center;
+   gap: 30px;
+   margin-bottom: 20px;
+   margin-top: 20px;
+   margin-left: 60px;
+   
+}
+
+.ajeitandoInformações{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+.dot.dot-disponivel{
+    background-color: #001457;
+}
+.dot.dot-fechado{
+   background-color:#c0c0c0 ;
+}
+
+.slot small{
+    margin-top:4px;
+    font-size:.68rem;
+}
+
+.slot-disponivel{
+    background:#dfe5ec;
+    color:#001457;
+    cursor:pointer;
+}
+
+.slot-disponivel:hover{
+    transform:scale(1.03);
+}
+
+.slot-ocupado{
+    background:#f3d7d7;
+    color:#770000;
+}
+
+.slot-fechado{
+    background:#fafafa;
+    color:#c0c0c0;
+}
+
+/* --------------------------------------------------------*/
+ 

@@ -1,0 +1,879 @@
+/* ===================================================
+   RESET
+=================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+
+    background:#eef3f8;
+
+    color:#243447;
+
+    min-height:100vh;
+
+}
+
+/* ===================================================
+   HEADER
+=================================================== */
+
+.top-header{
+
+    width:100%;
+
+    height:80px;
+
+    background:#060d1d;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 50px;
+
+    box-shadow:0 4px 18px rgba(0,0,0,.12);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+}
+
+.logo-area{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.logo-area img{
+
+    height: 50px;
+    width: 70px;
+    background-color: transparent;
+    border: transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+.logo-area img:hover{
+
+    transform:scale(1.1);
+    box-shadow: 0 5px 7px #222;
+}
+
+.logo-area h1{
+
+    color:#FFF;
+
+    font-size:26px;
+
+    font-weight:700;
+
+}
+
+.logo-area span{
+
+    display:block;
+
+    color:#dceeff;
+
+    margin-top:3px;
+
+    font-size:14px;
+
+}
+
+.btn-login{
+
+    border:none;
+
+    background:#ffffff;
+
+    color:#005ca9;
+
+    padding:12px 28px;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-login:hover{
+
+    background:#d9ebff;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===================================================
+   CONTAINER
+=================================================== */
+
+.container{
+
+    width:1400px;
+
+    max-width:95%;
+
+    margin:40px auto;
+
+    display:grid;
+
+    grid-template-columns:3fr 1fr;
+
+    gap:30px;
+
+    align-items:flex-start;
+
+}
+
+/* ===================================================
+   ÁREA CADASTRO
+=================================================== */
+
+.cadastro{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+/* ===================================================
+   BANNER
+=================================================== */
+
+.banner{
+
+    background:linear-gradient(
+    135deg,
+    #060d1d,
+    #0a1a33);
+
+    color:white;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.10);
+
+}
+
+.banner h2{
+
+    font-size:34px;
+
+    margin-bottom:10px;
+
+    font-weight:700;
+
+}
+
+.banner p{
+
+    font-size:17px;
+
+    line-height:28px;
+
+    color:#edf7ff;
+
+}
+
+/* ===================================================
+   FORM
+=================================================== */
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+/* ===================================================
+   SIDEBAR
+=================================================== */
+
+.sidebar{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+    position:sticky;
+
+    top:110px;
+
+}
+
+/* ===================================================
+   INFO CARD
+=================================================== */
+
+.info-card{
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    border-left:6px solid rgb(138, 186, 250);
+
+    transition:.30s;
+
+}
+
+.info-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.12);
+
+}
+
+.info-card h3{
+
+    color:#0057c2;
+
+    margin-bottom:15px;
+
+    font-size:21px;
+
+}
+
+.info-card p{
+
+    color:#5b6777;
+
+    line-height:25px;
+
+    font-size:15px;
+
+}
+
+.info-card ul{
+
+    margin-top:10px;
+
+    list-style:none;
+
+}
+
+.info-card li{
+
+    padding:10px 0;
+
+    color:#44515f;
+
+    border-bottom:1px solid #edf2f8;
+
+    font-size:15px;
+
+}
+
+.info-card li:last-child{
+
+    border-bottom:none;
+
+}
+
+/* ===================================================
+   BOTÃO SIDEBAR
+=================================================== */
+
+.btn-sidebar{
+
+    width:100%;
+
+    margin-top:20px;
+
+    border:none;
+
+    background:#0057c2;
+
+    color:#FFF;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-sidebar:hover{
+
+    background:#004b88;
+
+}
+
+/* ===================================================
+   ANIMAÇÕES
+=================================================== */
+
+.banner,
+.info-card{
+
+    animation:fadeUp .7s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==================================================
+    CARDS
+==================================================*/
+
+.card{
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+.card h3{
+
+    color:#0057c2;
+
+    font-size:24px;
+
+    border-bottom:2px solid #eef3f8;
+
+    padding-bottom:12px;
+
+    font-weight:600;
+
+}
+
+/*==================================================
+    GRIDS
+==================================================*/
+
+.grid-2{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:22px;
+
+}
+
+.grid-3{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr 1fr;
+
+    gap:22px;
+
+}
+
+/*==================================================
+    CAMPOS
+==================================================*/
+
+.campo{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.campo label{
+
+    font-size:14px;
+
+    color:#3b4b5d;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+}
+
+/*==================================================
+    INPUTS
+==================================================*/
+
+.campo input,
+.campo select{
+
+    width:100%;
+
+    height:52px;
+
+    border:1px solid #d8e3ec;
+
+    border-radius:10px;
+
+    padding:0 18px;
+
+    font-size:15px;
+
+    outline:none;
+
+    background:#fafcfe;
+
+    transition:.30s;
+
+}
+
+.campo input::placeholder{
+
+    color:#9aa8b6;
+
+}
+
+.campo input:hover,
+.campo select:hover{
+
+    border-color:#9bc5eb;
+
+}
+
+.campo input:focus,
+.campo select:focus{
+
+    border-color:#0057c2;
+
+    background:#ffffff;
+
+    box-shadow:0 0 0 4px rgba(0,87,194,.12);
+
+}
+
+/*==================================================
+    SELECT
+==================================================*/
+
+.campo select{
+
+    cursor:pointer;
+
+}
+
+/*==================================================
+    CHECKBOX
+==================================================*/
+
+.termos{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:12px;
+
+    background:#ffffff;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.05);
+
+}
+
+.termos input{
+
+    margin-top:3px;
+
+    transform:scale(1.2);
+
+    cursor:pointer;
+
+}
+
+.termos label{
+
+    line-height:24px;
+
+    color:#556575;
+
+    font-size:15px;
+
+}
+
+/*==================================================
+    BOTÕES
+==================================================*/
+
+.botoes{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:18px;
+
+    margin-top:10px;
+
+}
+
+.btn-limpar{
+
+    height: 45px;
+
+    border:none;
+
+    background:#dfe6ee;
+
+    color:#44515f;
+
+    padding:15px 35px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.30s;
+
+}
+
+.btn-limpar:hover{
+
+    background:#cfd8e3;
+
+}
+
+.btn-cadastrar{
+
+    border:none;
+
+    background:#0057c2;
+
+    color:#FFF;
+
+    padding:15px 45px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.30s;
+
+}
+
+.btn-cadastrar:hover{
+
+    background:#004985;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 20px rgba(0,92,169,.25);
+
+}
+
+/*==================================================
+    INPUT TELEFONE
+==================================================*/
+
+.iti{
+
+    width:100%;
+
+}
+
+.iti input{
+
+    width:100% !important;
+
+}
+
+/*==================================================
+    SCROLLBAR
+==================================================*/
+
+::-webkit-scrollbar{
+
+    width:7px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eef3f8;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#060d1d;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background: #060d1d;
+
+}
+
+.btn-gov{
+
+    width:30%;
+
+    height:51px;
+
+    background:white;
+
+    border:1px solid #2f66d0;
+
+    border-radius:7px;
+    margin-bottom: 20px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:15px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    color:#0c3d91;
+}
+
+.btn-gov:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.btn-gov svg{
+
+    color:#0c3d91;
+}
+
+.gov-logo{
+
+    font-size:32px;
+
+    font-weight:700;
+}
+
+.azul{
+    color:#0057c2;
+}
+
+.amarelo{
+    color:#ffcc00;
+}
+
+.verde{
+    color:#00a859;
+}
+
+
+/*==================================================
+    RESPONSIVO  (celular / tablet)
+    Este bloco fica NO FIM do arquivo de propósito:
+    em empate de especificidade, vale a regra que vem depois.
+==================================================*/
+@media(max-width:1200px){
+    .container{
+        grid-template-columns:1fr;
+    }
+    .sidebar{
+        position:relative;
+        top:0;
+    }
+}
+
+@media(max-width:900px){
+    .grid-2,
+    .grid-3{
+        grid-template-columns:1fr;
+        gap:16px;
+    }
+
+    /* Cabeçalho compacto: logo à esquerda, "Entrar" à direita (antes virava uma coluna alta) */
+    .top-header{
+        height:auto;
+        min-height:60px;
+        padding:8px 14px;
+        gap:10px;
+    }
+    .logo-area{
+        gap:10px;
+        min-width:0;
+    }
+    .logo-area img{
+        height:40px;
+        width:52px;
+    }
+    .logo-area h1{
+        font-size:18px;
+        line-height:1.1;
+    }
+    .logo-area span{
+        font-size:11px;
+        margin-top:1px;
+    }
+    .btn-login{
+        padding:10px 18px;
+        min-height:44px;
+        flex-shrink:0;
+    }
+
+    .container{
+        margin:20px auto;
+        gap:20px;
+    }
+    .card{
+        padding:18px;
+        gap:18px;
+    }
+    .card h3{
+        font-size:20px;
+    }
+
+    /* iOS dá zoom em campos com fonte < 16px */
+    .campo input,
+    .campo select,
+    .iti input{
+        font-size:16px;
+        height:50px;
+    }
+
+    .btn-gov{
+        width:100%;
+        font-size:16px;
+        gap:8px;
+    }
+    .gov-logo{
+        font-size:22px;
+    }
+
+    .termos input{
+        transform:scale(1.3);
+        margin:6px 6px 0 4px;
+    }
+}
+
+@media(max-width:600px){
+    .banner{
+        padding:22px 18px;
+    }
+    .banner h2{
+        font-size:26px;
+    }
+    .banner p{
+        font-size:15px;
+        line-height:24px;
+    }
+    /* "Cadastrar" em cima, "Limpar" embaixo */
+    .botoes{
+        flex-direction:column-reverse;
+    }
+    .btn-cadastrar,
+    .btn-limpar{
+        width:100%;
+        min-height:48px;
+    }
+}
+
+/* Telas de toque: o "levantar" do hover gruda no dedo */
+@media (hover:none){
+    .info-card:hover,
+    .btn-login:hover,
+    .btn-gov:hover,
+    .btn-cadastrar:hover{
+        transform:none;
+        box-shadow:none;
+    }
+}

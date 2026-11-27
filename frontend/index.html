@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#060d1d">
+    <title>CONECTA SCS - Sistema de Consultas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/Section_consulta.css">
+    <link rel="stylesheet" href="css/Section_horarios.css">
+    <link rel="stylesheet" href="css/Section_Login.css">
+    <link rel="stylesheet" href="css/Section_MeuSus.css">
+    <link rel="stylesheet" href="css/Section_Noticias.css">
+    <link rel="stylesheet" href="css/Section_TFD.css">
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.css" rel="stylesheet">
+    <!-- mobile.css SEMPRE por último: quem vem depois ganha empates de especificidade -->
+    <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+
+                <img src="../img/LOGO SCS.png" alt="Logo SUS" id="Logo SUS">
+
+                <div class="bottom-logo">
+                    <h1>Conecta SCS</h1>
+                    <span>O melhor sempre pra você!</span>
+                </div>
+
+            </div>
+
+            <nav>
+                
+                
+                <button class="nav-btn" onclick="mostrarPagina('MeuSUS'); alterarCor(this)">
+                    <span>Meu SUS</span>
+                </button>
+                <button class="nav-btn" onclick="mostrarPagina('consultas'); alterarCor(this)">
+                    <span>Consultas</span>
+                </button>
+                <button class="nav-btn nav-btn-ativo" onclick="mostrarPagina('noticias'); alterarCor(this)">
+                    <span>Notícias</span>
+                </button>
+                <button class="nav-btn" onclick="mostrarPagina('horarios'); alterarCor(this)">
+                    <span>Horários</span>
+                </button>
+                <button class="nav-btn" onclick="mostrarPagina('tfd'); alterarCor(this)">
+                    <span>TFD</span>
+                </button>
+                
+            
+            </nav>
+
+             <div class="Config">
+                <button class="UserAccount" onclick="mostrarPagina('cadastro'); alterarCor(this)"><img src="../img/user.png" alt=""></button>
+                </div>
+
+        </div>
+    </header>
+
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+    <main>
+        
+        <section id="noticias" class="pagina ativa">
+         
+            <div class="sliderOutdoor">
+
+    <div class="slides">
+
+        <img src="../img/Outdoor1.PNG" class="slide active">
+        <img src="../img/Outdoor2.PNG" class="slide">
+        <img src="../img/Outdoor3.PNG" class="slide">
+        <img src="../img/Outdoor4.PNG" class="slide">
+
+    </div>
+
+    <div class="indicadores">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+
+</div>
+
+
+        <div class="IntroductionCardsNotices">
+            <h2 class="TittleIntroductionCardsNotices">Você sempre informado!</h2>
+            <p class="subTittleIntroductionCardsNotices">Cards de notícias pra você sempre atualizado em tempo real</p>
+        </div>
+
+
+
+            <div class="cards-noticias">
+                
+                <article class="card">
+                    <img src="../img/vacinacao.jpg" alt="" align="center">
+                    <br>
+                    <br>
+                    <h3>Campanha de Vacinação</h3>
+                    <p>O Ministério da Saúde inicia nova campanha de vacinação em todo o Brasil...</p>
+                    <a href="https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/05/25/prefeitura-abre-mais-de-200-pontos-extras-de-vacinacao-contra-gripe-na-reta-final-da-campanha-no-rio.ghtml">Ler mais...</a>
+                </article>
+
+                <article class="card">
+                    <img src="../img/novaUnidadeSus.webp" alt="" align="center">
+                    <br>
+                    <br>
+                    <h3>Novas Unidades do SUS</h3>
+                    <p>Foram inauguradas 50 novas unidades de atendimento em várias regiões do país.</p>
+                    <a href="https://www.gov.br/saude/pt-br/assuntos/noticias/2026/abril/ministerio-da-saude-libera-r-1-2-bilhao-para-a-construcao-de-541-novas-unidades-de-saude-em-505-municipios-do-pais">Ler mais...</a>
+                </article>
+
+                <article class="card">
+                    <img src="../img/saude mental.png" alt="" align="center">
+                    <br>
+                    <br>
+                    <h3>Aprovação do projeto Saúde Mental</h3>
+                    <p>Foi aprovado um projeto de lei (PL 4.928/2023) que garante o acesso a programas de saúde mental para crianças e adolescentes no SUS. A proposta, aprovada em comissões do Senado e da Câmara...</p>
+                    <a href="https://www.camara.leg.br/noticias/1247511-comissao-aprova-projeto-que-garante-a-criancas-e-adolescentes-acesso-a-saude-mental-no-sus/">Ler mais...</a>
+                </article>
+
+            </div>
+
+
+
+            <div class="cards-noticias">
+                
+                <article class="card">
+                    <img src="../img/LutaSus.PNG" alt="" align="center">
+                    <br>
+                    <br>
+                    <h3>Ato no Municipal defende o SUS</h3>
+                    <p>Manifestantes, parlamentares progressistas, lideranças sindicais e movimentos sociais ocuparam as escadarias do Teatro Municipal de São Paulo na manhã desta terça-feira (7) para uma aula pública em defesa do Sistema Único de Saúde (SUS). O evento, realizado no Dia Mundial da Saúde, reforçou a importância da gestão pública e da participação popular na saúde brasileira</p>
+                    <a href="https://ptsaopaulo.org.br/noticias/ato-no-municipal-defende-o-sus-e-o-bem-viver-no-dia-mundial-da-saude/">Ler mais...</a>
+                </article>
+
+                <article class="card">
+                    <img src="../img/Hospitalinteligente.PNG" alt="" align="center">
+                    <br>
+                    <br>
+                    <h3>Governo federal vai construir primeiro hospital inteligente do SUS</h3>
+                    <p>Será a primeira unidade da rede de assistência de saúde digital do SUS; hospital será referência nacional e modelo de assistência em saúde totalmente digital para os países do bloco</p>
+                    <a href="https://www.noticiasaominuto.com.br/brasil/2347291/governo-federal-vai-construir-primeiro-hospital-inteligente-do-sus">Ler mais...</a>
+                </article>
+
+                <article class="card">
+                    <img src="../img/61MilExamesCirurgias.PNG" alt="" align="center">
+                    <br>
+                    <br>
+                    <h3>SUS faz mutirão com 61 mil cirurgias e exames</h3>
+                    <p>O Ministério da Saúde fará, neste sábado 13 e domingo 14, um mutirão com 61,6 mil cirurgias e exames pelo Sistema Único de Saúde (SUS). Deste número, 11,5 mil são cirurgias eletivas. Todos os estados e o Distrito Federal serão contemplados.</p>
+                    <a href="https://agorarn.com.br/ultimas/sus-faz-mutirao-com-61-mil-cirurgias-e-exames-neste-fim-de-semana/">Ler mais...</a>
+                </article>
+
+            </div>
+
+            <div class="IntroductionCardsNotices">
+                <button class="buttonsStyleActions">Mais Noticias...</button>
+            </div>
+
+
+            <div class="LinhaDeSeparacao"></div>
+
+
+ 
+           <div class="tittle-left-noticias">
+            <h1>Comunidade Terapeutica</h1>
+              
+            <div class="LinhaDeSeparacao-left-noticias"></div>
+           </div>
+
+            <div class="left-Noticias">
+
+                <div>
+                   <iframe width="560" height="330" src="https://www.youtube.com/embed/CiXd418aUwo?si=vXd_oNsjUnRKSrRJ" 
+                   title="YouTube video player" 
+                   frameborder="0" 
+                   allow="accelerometer; 
+                   autoplay; clipboard-write; 
+                   encrypted-media; gyroscope; picture-in-picture; 
+                   web-share" referrerpolicy="strict-origin-when-cross-origin" 
+                   allowfullscreen>
+                </iframe>
+
+                </div>
+                   <div class="informations-left-noticias">
+
+                    <div class="header-informations-left-noticias">
+                     <h1>ESTAMOS SEMPRE AQUI!</h1>
+                     </div>
+
+                     <div>
+                     <p>Dez a cada 100 familias sofrem por questões psicológicas, nos quais em sua grande maioria são homens da faixa de idade de 30 a 40 anos,
+                     jovens dentre a faixa de 12 a 27 anos apresentam estado mental abalado e fragmentado, nos quais em sua grande maioria apresentam erros e padrões não compreendidos ou então não seguidos na sociedade, levando a sequelas graves e casos de depressão muito cedo.
+                     Não segure e não se feche, estamos sempre aqui para te ajudar.</p>
+                     </div>
+
+                     <h3>Click no botao abaixo e saiba mais:</h3>
+                     <button>Ajude</button>
+                     <p>E converse conosco caso queira algo mais pessoal podemos visita-lo na sua casa!</p>
+                   </div>
+                <div>
+
+                </div>
+            </div>
+
+
+            <div class="LinhaDeSeparacao"></div>
+
+
+             <div class="tittle-left-noticias">
+            <h1>Partições Conectadas</h1>
+              
+            <div class="LinhaDeSeparacao-left-noticias"></div>
+           </div>
+
+            <div class="left-Noticias">
+                 <div>
+                   <iframe width="560" height="330" src="https://www.youtube.com/embed/CiXd418aUwo?si=vXd_oNsjUnRKSrRJ" 
+                   title="YouTube video player" 
+                   frameborder="0" 
+                   allow="accelerometer; 
+                   autoplay; clipboard-write; 
+                   encrypted-media; gyroscope; picture-in-picture; 
+                   web-share" referrerpolicy="strict-origin-when-cross-origin" 
+                   allowfullscreen>
+                </iframe>
+
+                </div>
+                   <div class="informations-left-noticias">
+
+                    <div class="header-informations-left-noticias">
+                     <h1>POSTOS LIGADOS CONOSCO</h1>
+                     </div>
+
+                     <div>
+                     <p>Hoje contamos com mais de 10 repartições interligadas com nosso software trazendo mais conforto
+                        e acessibilidade pra você, sem necessidade de presença e horarios, agora podemos atende-los da onde for,
+                        agendar de qualquer lugar, você estar sempre informado e ligado nosso intuito dessa parceria é trazer o 
+                        maior possivel, parceria que salva vidas, conectando vocês o mais proximo possivel da sua saude, buscando maior
+                        todos da nossa sociedade.
+                     </p>
+                     </div>
+
+                     <h3>Qual a minha Unidade?</h3>
+                     <h3>Posso consultar de outros locais?</h3>
+                     <h3>Para saber mais click no botao abaixo</h3>
+                     <button>Nossas repartições</button>
+                     
+                   </div>
+                <div>
+
+                </div>
+            </div>
+
+            <div class="LinhaDeSeparacao"></div>
+
+            <div class="subindo-noticias-animation">
+              
+                <div class="noticia-dentro-subindo">
+
+                    <img src="../img/ImagemVacinaçãoCardSubindo.jpg" alt="" class="img-subindo-noticias">
+
+                   <div class="information-subindo-noticias">
+                    <img src="../img/Mascote SUS aplicando vacina.png" alt="" class="mascoteDoSuS">
+                    <button type="button" class="btn-subindo-noticias">VACINAÇÃO</button>
+                   </div>  
+
+                    <p>Fique por dentro das datas e quais tipos de vacinas! <br>
+                    Click aqui para ser redirecionado!</p>
+                </div>
+
+            </div>
+           
+
+
+        
+   
+        </section>
+
+       
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+   <section id="consultas" class="pagina">
+    
+
+    <div class="hero-consulta">
+
+        <div class="hero-texto">
+            <h2 class="tittleConsultSUS">Marque seu exame com facilidade</h2>
+
+
+            <h4 class="ObservationsConsults">Obs: Vale lembrar que pra caso de cancelamento de exame é necessário
+                realizar uma ligação direta com o postinho ou repartição publica que será realizado tal exame
+                o número de contato estará logo abaixo no card de consulta agendada!
+            </h4>
+
+            <h4 class="ObservationsConsults">O Conecta SCS agradece sua cooperação e atenção!</h4>
+        </div>
+
+        <div class="hero-img">
+            <img src="../img/folderOutdorConsultas.jpg">
+        </div>
+
+    </div>
+
+       <div class="observations-exame-consult">
+            <p>
+                Preencha seus dados para marcar seus devidos exames que foram
+                encaminhados pelo seu posto de saude seguindo o oficio de preenchimento
+                <br>
+                Atenção, Selecione:
+                <br>
+                • Tipo de exame;
+                <br>
+                • Qual orgão público irá realizar conforme suas aproximidades;
+                <br>
+                • Data do exame será conforme demonstra o quadro de horários de cada orgão;
+                <br>
+                • Consulte seus dados se estão corretos e realize a solicitação
+            </p>
+
+        </div>
+
+    <div class="ConsultAndAgends">
+
+        <form id="form-consulta">
+
+            <h3>Agendar Exame</h3>
+
+            <label>Nome completo</label>
+            <input type="text" id="nome" required placeholder="Digite seu nome completo">
+
+            <div class="linha-dupla">
+
+                <div>
+                    <label>CPF</label>
+                    <input type="text" placeholder="000.000.000-00" required id="cpf">
+                </div>
+
+                <div>
+                    <label>Protocolo</label>
+                    <input type="number" required placeholder="Até 11 números" id="protocolo">
+                </div>
+
+            </div>
+
+            <label>Telefone para contato</label>
+            <input type="tel" required placeholder="(24) 99999-9999">
+
+            <label>Email</label>
+            <input type="email" id="email" required placeholder="Endereço de email:">
+
+            <label>Especialidade</label>
+
+            <select id="especialidade" required>
+
+                <option value="">Selecione</option>
+
+                <option value="Clinico Geral">Clínico Geral</option>
+
+                <option value="Dentista">Dentista</option>
+
+                <option value="Oftalmo">Oftalmologista</option>
+
+                <option value="Cardiologista">Cardiologista</option>
+
+            </select>
+
+            <label>Tipo Exame</label>
+
+            <select id="ExamesTipos" required>
+
+                <option value="">Selecione</option>
+
+                <option value="Raio X">Raio X</option>
+
+                <option value="Exame de Vista">Exame de Vista</option>
+
+                <option value="Exame de Sangue">Exame de Sangue</option>
+
+                <option value="Ortopédico">Exame Ortopédicos</option>
+
+                <option value="Exame Neurológico">Exame Neurológico</option>
+
+                <option value="Ultrassom">Ultrassom</option>
+
+                <option value="Covid">Covid</option>
+
+            </select>
+
+
+            <label>Repartição Pública</label>
+
+            <select id="Reparticoes" required>
+                <option value="">Selecione</option>
+                <option value="UPA BM">UPA Barra Mansa</option>
+                <option value="UPA VR">UPA Volta Redonda</option>
+                <option value="UPA Barra do Pirai">UPA Barra do Pirai</option>
+            </select>
+
+            <label>Data disponiveis:</label>
+
+            <input type="date" id="data" required>
+
+        <div class="Btn-Consulta-Exame">   
+
+            <button type="submit" class="AgendamentoConsulta_Btn">
+                Solicitar Exame
+            </button>
+
+            <button type="button" class="LimpaDados_Btn">
+                Limpar
+            </button>
+
+        </div> 
+            
+
+        </form>
+
+        <aside class="painel-lateral">
+
+            <h3>Informações importantes</h3>
+
+            <div class="info-card">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="icone">
+                <circle cx="12" cy="13" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 13V9M12 13L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M6 4L3 7M18 4L21 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg> 
+              Chegue 15 minutos antes
+            </div>
+
+            <div class="info-card">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="icone">
+                <path d="M6 2h9l3 3v17H6z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"/>
+                <path d="M9 10h6M9 14h6M9 18h6"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"/>
+                </svg> 
+              Leve documento com foto
+            </div>
+
+            <div class="info-card">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="icone">
+                <rect x="3" y="5" width="18" height="14" rx="2"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"/>
+                <path d="M3 10h18"
+                stroke="currentColor"
+                stroke-width="2"/>
+                </svg>
+              Cartão SUS obrigatório
+            </div>
+
+            <div class="info-card">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="icone">
+                <path d="M6.6 10.8c1.5 3 3.9 5.4 6.9 6.9l2.3-2.3c.3-.3.8-.4 1.2-.3
+                1 .3 2 .5 3 .5.6 0 1 .4 1 1V21c0 .6-.4 1-1 1
+                C10.3 22 2 13.7 2 3c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1
+                0 1 .2 2 .5 3 .1.4 0 .9-.3 1.2z"
+                fill="currentColor"/>
+                </svg>
+              Cancelamentos por telefone
+            </div>
+
+            <div class="unidade-card">
+
+                <h3>Unidade de atendimento</h3>
+
+                <p>
+                    Posto de Saúde do Bairro<br>
+                    Rua das Flores, 123
+                </p>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+    <div id="resultado-consulta"></div>
+
+   
+
+</section>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+        </section>
+
+     <section id="horarios" class="pagina">
+       
+
+    <div class="hero-consulta">
+
+        <div class="hero-texto">
+            <h2 class="tittleConsultSUS">Consulte a agenda da sua Região!</h2>
+            <h4 class="tittleConsultSUS">Observações:</h4>
+
+            <p>
+                Abaixo estão os horários dos médicos disponíveis na unidade de saúde.
+                Consulte os horários antes de comparecer ao atendimento.
+                Os atendimentos são realizados por ordem de chegada.
+            </p>
+
+            <br>
+
+            <h4 class="tittleConsultSUS">
+                O SUS mais perto de você 
+            </h4>
+        </div>
+
+        <div class="hero-img">
+            <img src="../img/horariosOutdoor.png" alt="">
+        </div>
+
+    </div>
+
+    <div class="wrap">
+
+
+       <div class="informationsHorarios_ConectsSCS">
+
+        <p class="eyebrow">Agenda da Unidade</p>
+
+        <p class="page-sub">
+            Horários de funcionamento dos postos da sua região 
+            <br>Filtre o local e veja os médicos disponíveis no local e também os eventos importantes da semana
+            <br>Caso haja alguma dúvida relacionado aos eventos ou então a consultas, pedimos por gentileza que ligue pra sua repartição. 
+            <br>Conecta SCS - SUS Agradece sua atenção
+        </p>
+
+      </div> 
+
+        <div class="agenda-toolbar">
+
+            <div class="agenda-week" id="agendaWeekLabel">
+            </div>
+
+            <label class="field-inline">
+
+                <span class="typesStylesHour">Especialidade</span>
+
+                <select id="filtroEspecialidade">
+
+                    <option value="">
+                        Todas
+                    </option>
+
+                    <option>
+                        Clínico Geral
+                    </option>
+
+                    <option>
+                        Dentista
+                    </option>
+
+                    <option>
+                        Oftalmologista
+                    </option>
+
+                    <option>
+                        Cardiologista
+                    </option>
+
+                    <option>
+                        Pediatra
+                    </option>
+
+                    <option>
+                        Ginecologista
+                    </option>
+
+                </select>
+
+                <span class="typesStylesHour">Datas</span>
+                <input type="date">
+
+                <button class="buttonsStyleActions">Hoje</button>
+
+            </label>
+
+        </div>
+
+        <div class="agenda-legend">
+
+            <span>
+                <div class="ajeitandoInformações">
+                <div class="dot dot-disponivel"> </div>
+                    <p>Disponível</p>
+               </div>
+                
+            </span>
+
+            <span>
+                <div class="ajeitandoInformações">
+                <div class="dot dot-fechado"></div>
+                <p>Sem atendimento</p>
+                </div>
+            </span>
+
+        </div>
+
+        <div class="agenda-wrap">
+
+            <div id="agendaGrid" class="agenda-grid">
+
+            </div>
+
+        </div>
+
+    </div>
+    </section>
+
+   
+            
+        
+
+        
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+     <section id="tfd" class="pagina">
+        <h2>TFD - Tratamento Fora de Domicílio</h2>
+        <p>Em construção: aqui ficará o acompanhamento das solicitações de TFD.</p>
+    </section>
+
+        <section id="cadastro" class="pagina">
+            <h2>ENTRAR</h2>
+
+            <div class="cadastroDeUsuarios">
+
+            <form id="form-cadastro">
+
+
+
+                
+                <label>Email:</label>
+                <input type="email" required placeholder="Digite seu email" class="input-cadastro">
+
+                <label>Senha:</label>
+                <input type="password" required placeholder="Digite sua senha" class="input-cadastro">
+
+                <a href="">Esqueceu sua senha?</a>
+               
+
+                
+
+                
+
+                 <div class="LoginButtonCadaster"> 
+                
+                    <button type="submit" id="loginUser">Entrar</button>
+                 </div>
+
+                 <div class="SeparaçãoCadastro">
+                    <span class="Linha"></span>
+                        <p>ou</p>
+                     <span class="Linha"></span>   
+                 </div>
+                    
+                
+         
+               <div class="LoginButtonCadaster">  
+                 <button class="btn-gov" type="button">
+    
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                     width="28"
+                     height="28"
+                     fill="none"
+                     viewBox="0 0 24 24"
+                     stroke="currentColor">
+
+                    <path stroke-linecap="round"
+                     stroke-linejoin="round"
+                     stroke-width="2"
+                     d="M16 14a4 4 0 100-8 4 4 0 000 8zM8 14a4 4 0 100-8 4 4 0 000 8zm8 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4zM8 16c-.29 0-.62.02-.97.05C4.34 16.25 0 17.54 0 20v2h6"/>
+                    </svg>
+
+                    <span>Entrar com</span>
+
+                    <span class="gov-logo">
+                     <span class="azul">g</span><span class="amarelo">o</span><span class="verde">v</span><span class="amarelo">.</span><span class="azul">b</span><span class="amarelo">r</span>
+                    </span>
+                 </button>
+
+                </div> 
+
+                 <div class="LinhaDeSeparacao"></div>
+                  
+                    <p>Ainda não possui conta? <a href="cadastro.html">Criar Conta</a></p>
+                    
+
+
+                
+                
+
+            </form>
+             
+            
+        <div class="BannersLogin">    
+
+           <div class="slider">
+
+            <img src="../img/sus imagem.jpg" id="slideCadaster" alt="Banner SUS">
+
+           </div>
+
+           <div class="informationsLogin">
+               <button class="FooterFixedButtonLogin">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="SvgsLogin">
+                <path fill="currentColor" d="M12 12a4 4 0 1 0-4-4a4 4 0 0 0 4 4Zm0 2c-3.3 0-6 2.7-6 6h12c0-3.3-2.7-6-6-6Zm7.7-7.3l-3 3l-1.4-1.4l-1.4 1.4l2.8 2.8l4.4-4.4Z"/>
+                </svg>
+              
+                <p>Conectado SUS</p>
+            </button>
+
+               <button class="FooterFixedButtonLogin" id="informationsGovLogin">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="SvgsLogin">
+                <path fill="currentColor" d="M12 2L2 7v2h20V7Zm-8 9v8H2v2h20v-2h-2v-8h-2v8h-2v-8h-2v8h-2v-8h-2v8H8v-8Z"/>
+                </svg>
+               
+                <p>Informações Gov</p>
+            </button>
+
+               <button class="FooterFixedButtonLogin">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="SvgsLogin">
+                <path fill="currentColor" d="M15 3l-6 2l-6-2v17l6 2l6-2l6 2V5Zm-6 15l-4-1.3V5.6L9 7Zm6-2V5.9l4 1.3v11.1Zm-3-5a3 3 0 1 0-3-3a3 3 0 0 0 3 3Z"/>
+                </svg>
+              
+                <p>Mapas de Postinhos</p>
+            </button>
+
+               <button class="FooterFixedButtonLogin" id="LGPD-protection-action">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="SvgsLogin">
+                <path fill="currentColor" d="M12 2L4 5v6c0 5 3.4 9.7 8 11c4.6-1.3 8-6 8-11V5Zm0 18c-3.5-1.2-6-4.9-6-9V6.3l6-2.1l6 2.1V11c0 4.1-2.5 7.8-6 9Z"/>
+                </svg>
+             
+                <p>LGPD Proteção</p>
+            </button>
+
+               <button class="FooterFixedButtonLogin">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" class="SvgsLogin">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                d="M22 16.92v3a2 2 0 0 1-2.18 2
+                19.79 19.79 0 0 1-8.63-3.07
+                19.5 19.5 0 0 1-6-6
+                A19.79 19.79 0 0 1 2.08 4.18
+                2 2 0 0 1 4.06 2h3
+                a2 2 0 0 1 2 1.72
+                c.12.89.33 1.76.63 2.6
+                a2 2 0 0 1-.45 2.11L8.09 9.91
+                a16 16 0 0 0 6 6l1.48-1.15
+                a2 2 0 0 1 2.11-.45
+                c.84.3 1.71.51 2.6.63
+                A2 2 0 0 1 22 16.92z"/>
+                </svg>
+             
+                <p>Telefone</p>
+            </button>
+
+
+           </div>
+
+        </div>  
+
+          </div>
+
+            
+
+   
+
+        </section>
+
+
+         
+        
+        
+        
+        
+        
+        
+        
+        
+    <section id="MeuSUS" class="pagina">
+    
+         <div class="dentroDoMeusSus">
+
+
+            <div class="ActionsMySus">  
+        
+              
+                <button class="ActionsMySus-btn" onclick="BtnSUS('exames', this)">
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" 
+                     viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+                     <path d="M9 2h6"/>
+                     <path d="M10 2v4"/>
+                     <path d="M14 2v4"/>
+                     <path d="M8 6h8l3 5-7 11-7-11z"/>
+                    </svg>
+                    EXAMES 
+                
+                </button>
+
+
+        
+                <button class="ActionsMySus-btn" onclick="BtnSUS('vacinacao', this)">
+                     <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+                      <path d="M18 2l4 4"/>
+                      <path d="M14 6l4 4"/>
+                      <path d="M3 21l6-6"/>
+                      <path d="M10 11l3 3"/>
+                      <path d="M14 6l-9 9"/>
+                     </svg>
+                    VACINAÇÃO
+                </button>
+
+
+
+        
+                <button class="ActionsMySus-btn" onclick="BtnSUS('local', this)">
+                   <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+                    <path d="M12 21s-6-4.35-6-10a6 6 0 0 1 12 0c0 5.65-6 10-6 10z"/>
+                    <circle cx="12" cy="11" r="2"/>
+                   </svg>
+
+                    LOCALIDADE
+                </button>
+
+
+
+        
+                <button class="ActionsMySus-btn" align="center" onclick="BtnSUS('registro', this)">
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg"
+                       viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+                     <path d="M4 3h12l4 4v14H4z"/>
+                     <path d="M14 3v4h4"/>
+                     <path d="M8 13h8"/>
+                     <path d="M8 17h5"/>
+                    </svg>
+                    REGISTRO
+                </button>
+        
+
+
+                <button class="ActionsMySus-btn" onclick="BtnSUS('cardeneta', this)">
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+                    <path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 0-2 2z"/>
+                    <path d="M6 3v18"/>
+                    <path d="M9 8h6"/>
+                    <path d="M9 12h6"/>
+                    </svg>
+                    CARDENETA
+                </button>
+
+
+        
+                <button class="ActionsMySus-btn" onclick="BtnSUS('agendamento', this)">
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+                    <rect x="3" y="4" width="18" height="18" rx="2"/>
+                    <path d="M16 2v4"/>
+                    <path d="M8 2v4"/>
+                    <path d="M3 10h18"/>
+                    </svg>
+                    AGENDA
+                </button>
+
+
+
+        
+                <button class="ActionsMySus-btn" align="center" onclick="BtnSUS('rede', this)">
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+                     <circle cx="5" cy="12" r="2"/>
+                     <circle cx="19" cy="5" r="2"/>
+                     <circle cx="19" cy="19" r="2"/>
+
+                     <path d="M7 12h10"/>
+                     <path d="M17.5 6.5l-5 4"/>
+                     <path d="M17.5 17.5l-5-4"/>
+                    </svg>
+                    REPARTIÇÕES
+                </button>
+    
+            </div>
+              
+         <div id="exames" class="conteudoSUS">  
+
+                 <h2>Exames</h2>
+                  <p>Você pode consulta-los ou baixar em PDF, Documento assinado pelo SUS - Postinho responsável da sua residência</p>
+                   <br>
+
+                 <div class="TodasOsExames"> 
+
+                  <div class="PesquisaExames"> 
+                   
+                  <input type="search" placeholder="Pesquisar:">
+
+                   <select name="Tags" id="TypeExam">
+                    <option value="Selecione">Especialidade:</option>
+                     <option value="Cardiologista">Cardiologista</option>
+                     <option value="Ortopedista">Ortopedista</option>
+                     <option value="Pediatra">Pediatra</option>
+                   </select>
+
+                   <select name="Tags" id="TypeExam">
+                    <option value="Selecione">Tipo:</option>
+                     <option value="RaioX">Raio X</option>
+                     <option value="Sangue">Exame de Sangue</option>
+                     <option value="Vista">Exame de Vista</option>
+                     <option value="Ortopedicos">Exames Ortopédicos</option>
+                     <option value="Neurologicos">Exames Neurológicos</option>
+                     <option value="Ultrassom">Ultrassom</option>
+                     <option value="Covid">Covid</option>
+                   </select>
+
+                   <select name="Tags" id="TypeExam">
+
+                    <option value="Selecione">Periodo:</option>
+                     <option value="RaioX">Mais Recentes</option>
+                     <option value="Sangue">Meses Anteriores</option>
+                     <option value="Vista">Futuramente</option>
+                     
+                   </select>
+
+                   <button class="FiltroExameSus">
+                    Filtrar
+                   </button>
+                   
+                </div>
+
+
+
+
+                <div class="ExamsPreview">
+
+
+                    <div class="TypeExamConsult">                       
+                        <button class="RaioXButton">
+                            <svg class="raioXSvg" xmlns="http://www.w3.org/2000/svg" 
+                             width="64" 
+                             height="64" 
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                           <rect x="5" y="2" width="14" height="20" rx="2"/>
+                           <circle cx="12" cy="7" r="1"/>
+                           <path d="M12 8v8"/>
+                           <path d="M9 12h6"/>
+                           <path d="M10 16l2-2 2 2"/>
+                        </svg>
+                        </button>
+                      <div class="informationsExams">
+                        <h3 id="tipo">Raio X</h3>
+                        <p>Data: 31/07/2026</p>
+                        <p>Especialidade: Ortopedista • Dra. Luiza Andrade</p>                      
+                      </div>
+                      <div class="InteractionsExams">
+                        <button class="visualizarButton">
+                            <svg class="viualizarSvg" xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/>
+                            <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                            Visualizar
+                        </button>
+                        <button class="excelButton">
+                            <svg class="excelSvg" xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            <path d="M14 2v6h6"/>
+                            <path d="M9 13l4 4"/>
+                            <path d="M13 13l-4 4"/>
+                          </svg>
+                            Excel
+                        </button>
+                        <button class="pdfButton">
+                            <svg class="pdfSvg" xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            <path d="M14 2v6h6"/>
+                            <path d="M8 15h2a2 2 0 000-4H8v8"/>
+                            <path d="M14 19v-8h2a2 2 0 010 4h-2"/>
+                            </svg>
+                            PDF
+                        </button>
+                        </div>
+                    </div>
+
+
+                    <div class="TypeExamConsult">                       
+                        <button class="SangueButton">
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M9 2l6 6"/>
+                            <path d="M15 8l-7 7a3 3 0 104 4l7-7"/>
+                            <path d="M8 13l3 3"/>
+                            </svg>
+                        </button>
+                      <div class="informationsExams">
+                        <h3 id="tipo">Exame de sangue</h3>
+                        <p>Data: 31/08/2026</p>
+                        <p>Especialidade: Cardiologista • Dr. Fernando Luis</p>                      
+                      </div>
+                      <div class="InteractionsExams">
+                        <button class="visualizarButton">
+                            <svg class="viualizarSvg" xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/>
+                            <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                            Visualizar
+                        </button>
+                        <button class="excelButton">
+                            <svg class="excelSvg" xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            <path d="M14 2v6h6"/>
+                            <path d="M9 13l4 4"/>
+                            <path d="M13 13l-4 4"/>
+                          </svg>
+                            Excel
+                        </button>
+                        <button class="pdfButton">
+                            <svg class="pdfSvg" xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            <path d="M14 2v6h6"/>
+                            <path d="M8 15h2a2 2 0 000-4H8v8"/>
+                            <path d="M14 19v-8h2a2 2 0 010 4h-2"/>
+                            </svg>
+                            PDF
+                        </button>
+                        </div>
+                    </div>
+
+
+
+
+                    <div class="TypeExamConsult">                       
+                        <button class="ultrassomButton">
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <rect x="4" y="3" width="12" height="18" rx="2"/>
+                            <path d="M16 8l4-2v12l-4-2"/>
+                            <circle cx="10" cy="9" r="1"/>
+                            <path d="M8 14h4"/>
+                        </svg>
+                        </button>
+                      <div class="informationsExams">
+                        <h3 id="tipo">Ultrasom</h3>
+                        <p>Data: 20/09/2026</p>
+                        <p>Especialidade: Cardiologista • Dr. Fernando Luis</p>                      
+                      </div>
+                      <div class="InteractionsExams">
+                        <button class="visualizarButton">
+                            <svg class="viualizarSvg" xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/>
+                            <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                            Visualizar
+                        </button>
+                        <button class="excelButton">
+                            <svg class="excelSvg" xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            <path d="M14 2v6h6"/>
+                            <path d="M9 13l4 4"/>
+                            <path d="M13 13l-4 4"/>
+                          </svg>
+                            Excel
+                        </button>
+                        <button class="pdfButton">
+                            <svg class="pdfSvg" xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            <path d="M14 2v6h6"/>
+                            <path d="M8 15h2a2 2 0 000-4H8v8"/>
+                            <path d="M14 19v-8h2a2 2 0 010 4h-2"/>
+                            </svg>
+                            PDF
+                        </button>
+                        </div>
+                    </div>
+
+
+
+                    <div class="TypeExamConsult">                       
+                        <button class="VistaButton">
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                             <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/>
+                             <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                      <div class="informationsExams">
+                        <h3 id="tipo">Exame de Vista</h3>
+                        <p>Data: 27/09/2026</p>
+                        <p>Especialidade: Cardiologista • Dr. Fernando Luis</p>                      
+                      </div>
+
+                      <div class="InteractionsExams">
+                        <button class="visualizarButton">
+                            <svg class="viualizarSvg" xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/>
+                            <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                            Visualizar
+                        </button>
+                        <button class="excelButton">
+                            <svg class="excelSvg" xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            <path d="M14 2v6h6"/>
+                            <path d="M9 13l4 4"/>
+                            <path d="M13 13l-4 4"/>
+                          </svg>
+                            Excel
+                        </button>
+                        <button class="pdfButton">
+                            <svg class="pdfSvg" xmlns="http://www.w3.org/2000/svg"
+                             width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            <path d="M14 2v6h6"/>
+                            <path d="M8 15h2a2 2 0 000-4H8v8"/>
+                            <path d="M14 19v-8h2a2 2 0 010 4h-2"/>
+                            </svg>
+                            PDF
+                        </button>
+                        </div>
+                    </div>
+
+
+
+
+                </div>
+
+
+
+
+
+                </div> 
+    </div>
+        
+                
+          
+               
+         <div id="vacinacao" class="conteudoSUS">
+          <h2>Vacinação</h2>
+          <p>Aqui ficariam os dados de vacinação do usuário...</p>
+          <h3>Data das vacinações:</h3>
+          <div class="PostinhosLocais">
+            <select name="Postinhos" id="Postinhos">
+                <option value="Selecione">Postos:</option>
+                <option value="VR">Volta Redonda</option>
+                <option value="BM">Barra Mansa</option>
+                <option value="RS">Resende</option>
+                <option value="ITA">Itatiaia</option>
+                <option value="PR">Porto Real</option>
+            </select>
+          </div>
+        </div>
+
+
+
+        <div id="local" class="conteudoSUS">
+      
+            <h2>Localidade</h2>
+           <p>Informações sobre unidades de saúde próximas...</p>
+       </div>
+
+    
+       <div id="registro" class="conteudoSUS">
+        <h2>Registro</h2>
+        <p>Informações do registro do paciente.</p>
+       </div>
+
+
+
+    
+       <div id="cardeneta" class="conteudoSUS">
+        <h2>Caderneta</h2>
+        <p>Histórico médico e vacinal.</p>
+      </div>
+
+    
+      <div id="agendamento" class="conteudoSUS">
+        <h2>Agendamentos</h2>
+        <p>Consultas marcadas e exames futuros.</p>
+      </div>
+
+    
+      <div id="rede" class="conteudoSUS">
+        <h2>Redes Conectadas</h2>
+        <p>Lista de unidades e hospitais vinculados.</p>
+      </div>
+
+     
+
+
+
+        
+        </div>
+
+
+        
+   
+            
+
+        </section>
+    </main>
+
+    <footer class="infromationsSCS">
+        <div class="DescriptionsInformations">
+        <h4>Aqui você encontra o suporte que você Merece!</h4>
+        <p>Consulte o sistema tire suas dúvidas e faça parte também da nossa equipe</p>
+        </div>
+
+        <div class="infromationsSCSActions">
+
+
+    <div>
+
+       <button class="FooterFixedButton">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+    <path stroke-linecap="round" stroke-linejoin="round"
+    d="M17 21v-2a4 4 0 0 0-4-4H5
+    a4 4 0 0 0-4 4v2"/>
+    <circle cx="9" cy="7" r="4"/>
+    <path stroke-linecap="round" stroke-linejoin="round"
+    d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+    <path stroke-linecap="round" stroke-linejoin="round"
+    d="M16 3.13a4 4 0 0 1 0 7.75"/>
+</svg>
+        Quem somos?
+    </button>
+
+       <button class="FooterFixedButton">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+    <rect x="2" y="7" width="20" height="14" rx="2"/>
+    <path stroke-linecap="round" stroke-linejoin="round"
+    d="M16 7V5a4 4 0 0 0-8 0v2"/>
+</svg>
+        Trabalhe Conosco
+    </button>
+    </div>
+
+    <div>
+
+       <button class="FooterFixedButton">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+    <path stroke-linecap="round" stroke-linejoin="round"
+    d="M22 16.92v3a2 2 0 0 1-2.18 2
+    19.79 19.79 0 0 1-8.63-3.07
+    19.5 19.5 0 0 1-6-6
+    A19.79 19.79 0 0 1 2.08 4.18
+    2 2 0 0 1 4.06 2h3
+    a2 2 0 0 1 2 1.72
+    c.12.89.33 1.76.63 2.6
+    a2 2 0 0 1-.45 2.11L8.09 9.91
+    a16 16 0 0 0 6 6l1.48-1.15
+    a2 2 0 0 1 2.11-.45
+    c.84.3 1.71.51 2.6.63
+    A2 2 0 0 1 22 16.92z"/>
+</svg>
+        Contate-nos
+    </button>
+
+       <button class="FooterFixedButton">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+    <path stroke-linecap="round" stroke-linejoin="round"
+    d="M18 10a6 6 0 0 0-12 0v4a2 2 0 0 0 2 2h2v-4H6m12 0v4h-4v4h2a2 2 0 0 0 2-2v-4m0-4"/>
+</svg>
+        Suporte
+    </button>
+    </div>
+
+    </div>
+   </footer>
+
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+    <footer class="footerBackPage">
+        <p>© 2025 SUS Ligado - Conecta SCS - Você integrado a Saúde</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.3/html2pdf.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
+    <script src="scripts/script.js"></script>
+    <script src="scripts/login.js"></script>
+    
+</body>
+</html>
+     

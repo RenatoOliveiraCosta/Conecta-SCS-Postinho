@@ -1,0 +1,239 @@
+/* ------------------------ OUTDOOR DE NOTICIAS ---------------------------*/
+.sliderOutdoor{
+    width:100%;
+    height:400px;
+    position:relative;
+    overflow:hidden;
+    border-radius:10px;
+    margin-bottom: 50px;
+    background-color: #ffffff;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-right: 80px;
+}
+
+.BannersLogin{
+    width: 100%;
+    flex-direction: column;
+}
+
+.slider{
+    width:100%;
+    height:400px;
+    position:relative;
+    overflow:hidden;
+    border-radius:10px;
+    margin-bottom: 30px;
+    background-color: #ffffff;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-right: 80px;
+}
+
+.slider,img{
+    display: flex;
+    width: 90%;
+    border-radius: 10px;
+}
+
+#slideCadaster{
+    height: 370px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.informationsLogin{
+    width: 89.9%;
+    height: 13%;
+    gap: 20px;
+    border-radius: 10px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+    background-color: #86b8fd1e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slides{
+    width:100%;
+    height:100%;
+    position:relative;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+    opacity:0;
+    transition: opacity .8s ease;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+.indicadores{
+    position:absolute;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    gap:10px;
+}
+
+.dot{
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:#ccc;
+    cursor:pointer;
+}
+
+.dot.active{
+    background:#0066ff;
+}
+
+
+.IntroductionCardsNotices{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 20px;
+    margin-top: 50px;
+}
+
+.TittleIntroductionCardsNotices{
+    font-size: 28px;
+    color: #002763;
+}
+
+.subTittleIntroductionCardsNotices{
+    font-size: 20px;
+}
+
+
+/*-------------------------------------------------------------------------*/
+
+
+
+/* ------------------------ CARDS DE NOTICIAS DO SITE --------------------*/
+.cards-noticias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+    
+}    
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    width: 540px;
+    
+       
+}
+
+.card img{
+    height: 320px;
+    width: 400px;
+    border-radius: 20px;
+    transition: 0.3s;
+    cursor: pointer;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.card img:hover{
+    transform: scale(1.02);
+    box-shadow: 0px 8px 9px #000000;
+}
+/* -----------------------------------------------------------------*/
+
+
+
+
+/* ------------ NOTICIAS ANIMAÇÕES DE SUBIDA --------------------*/
+
+.subindo-noticias-animation{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.noticia-dentro-subindo{
+    display: flex;
+    background-color: #002763;
+    color: aliceblue;
+    width: 95%;
+    align-items: center;
+    justify-content: space-around;
+    height: 120px;
+    border-radius: 10px;
+    border-bottom: 1px solid #000b1b;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.noticia-dentro-subindo:hover{
+   transform:translateY(-5px);
+   box-shadow: 0px 5px 10px #000000f5;
+}
+
+.img-subindo-noticias{
+    height: 100px;
+    width: 130px;
+    box-shadow: 10px 2px 5px 5px #001535;
+}
+
+
+.mascoteDoSuS{
+    height: 122%;
+    width: 30%;
+    margin-bottom: 5%;
+    margin-right: -60px;
+    z-index: 2;
+}
+
+.btn-subindo-noticias{
+    color: #d6d6d6;
+    height: 80%;
+    width: 300px;
+    position: relative;
+    z-index: 1;
+    font-size: 30px;
+    font-family: sans-serif;
+    font-weight: bold;
+    border-left: transparent;
+    background-color: transparent;
+    border-top: 4px solid #001947;
+    border-bottom: 4px solid #001947;
+    border-right: 4px solid #001947;
+}
+
+.information-subindo-noticias{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 40%;
+    box-sizing: border-box;
+    margin: 0;
+    gap: 0;
+}

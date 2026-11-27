@@ -1,0 +1,172 @@
+.UserAccount {
+  display: flex;                  /* permite alinhar com flexbox */
+  align-items: center;            /* centraliza verticalmente */
+  justify-content: flex-end;      /* move o ícone pra direita */
+  background-color: transparent;
+  border: transparent;
+  border-radius: 15px;
+  width: 75px;                   /* largura inicial */
+  height: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;      /* suaviza a expansão */
+  overflow: hidden;               /* evita conteúdo sair do botão */
+}
+
+.UserAccount:hover {
+  width: 130px;                   /* expande ao passar o mouse */
+  background-color: #d8eaff;      /* muda sutilmente a cor */
+  box-shadow: 0 0 10px #0099ff88; /* brilho leve */
+}
+
+.UserAccount img {
+  height: 40px;                   /* tamanho do ícone */
+  width: auto;
+  margin-left: 30px;             /* distância da borda direita */
+  transition: transform 0.3s ease;
+}
+
+.UserAccount:hover img {
+  transform: scale(1.1);          /* ícone cresce levemente */
+}
+
+.UserAccount-ativo {
+  width: 130px;                   /* expande ao passar o mouse */
+  background-color: #d8eaff;      /* muda sutilmente a cor */
+  box-shadow: 0 0 10px #0099ff88; /* brilho leve */
+}
+
+/* ------------------- ESTILIZAÇÃO DO LOGIN ----------------------- */
+
+.cadastroDeUsuarios{
+    display: flex;
+    width: 100vw;
+    gap: 80px;
+}
+
+
+#form-cadastro{
+    width: 60%;
+    max-width: 1000px;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+    display:flex;
+
+    flex-direction:column;
+
+    
+    
+}
+
+.SeparaçãoCadastro{
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.Linha{
+    width: 70%;
+    background-color: #808080;
+    height: 1px;
+     
+}
+
+.input-cadastro{
+    width: 90%;
+   
+   
+}
+
+
+.LoginButtonCadaster {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+#loginUser{
+    width:90%;
+
+    height:42px;
+
+    font-size: 20px;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+.btn-gov{
+
+    width:90%;
+
+    height:51px;
+
+    background:white;
+
+    border:1px solid #2f66d0;
+
+    border-radius:7px;
+    margin-bottom: 20px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:15px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    color:#0c3d91;
+}
+
+.btn-gov:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.btn-gov svg{
+
+    color:#0c3d91;
+}
+
+.gov-logo{
+
+    font-size:32px;
+
+    font-weight:700;
+}
+
+.azul{
+    color:#0057c2;
+}
+
+.amarelo{
+    color:#ffcc00;
+}
+
+.verde{
+    color:#00a859;
+}
+
+

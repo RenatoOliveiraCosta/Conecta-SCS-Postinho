@@ -180,11 +180,11 @@ ConectaSCS/
 
 **Integrantes:** inserir os nomes completos, papéis e usuários GitHub de todos os participantes da equipe.
 
-| Integrante | Papel no projeto | GitHub |
-|---|---|---|
-| A preencher pela equipe | Desenvolvimento | A preencher |
-| A preencher pela equipe | Desenvolvimento | A preencher |
-
+| Integrantes
+Cauã Landim
+kauã Duarte
+Matheus Braga
+Renato Oliveira 
 **Licença:** MIT (conforme recomendação do template da disciplina). Consulte o arquivo `LICENSE`.
 
 Projeto desenvolvido na disciplina **Práticas Extensionistas Integradoras III — Engenharia de Software, UBM, 2026**.

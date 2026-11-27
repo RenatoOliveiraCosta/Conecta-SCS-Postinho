@@ -178,9 +178,8 @@ ConectaSCS/
 
 ## Equipe e licença
 
-**Integrantes:** inserir os nomes completos, papéis e usuários GitHub de todos os participantes da equipe.
-
 | Integrantes
+
 Cauã Landim
 kauã Duarte
 Matheus Braga
